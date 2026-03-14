@@ -1,0 +1,2 @@
+,pair,name1,gender1,age1,name2,age2,gender2,condition,angle,bean1GridX,bean1GridY,bean2GridX,bean2GridY,playerGridX,playerGridY,reactionTime,trajectory,aimAction,goal,stepRoleList,ifStepSwitch,ifTrialContainsSwitch,mainRole,beanEaten
+0,1,test,f,test,test,test,f,None,35.83765295427828,4,12,0,9,2,4,"[2201, 2513, 2881, 3338, 3817, 4273, 4817]","[(2, 4), [2, 5], [2, 6], [2, 7], [2, 8], [2, 9], [1, 9], [0, 9]]","[(0, 1), (0, 1), (0, 1), (0, 1), (0, 1), (-1, 0), (-1, 0)]","[0, 0, 0, 0, 0, 2, 2]","[2, 2, 2, 2, 2, 2, 2]","[False, False, False, False, False, False, False]",False,2,2
